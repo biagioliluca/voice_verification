@@ -1,0 +1,4 @@
+.env
+lfw_dataset/
+vctk_corpus/
+**/__pycache__/
